@@ -1,0 +1,140 @@
+.weatherComponent {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid blanchedalmond;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.locationContainer {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+.iconContainer {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 100px;
+  height: 100px;
+  align-self: center;
+}
+
+.locationDetails {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+  font-size: 26px;
+}
+
+.currentWeatherContainer {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  font-size: 26px;
+  margin-top: 10px;
+}
+
+.temperatureDetails {
+  display: flex;
+  width: 70%;
+  font-size: 80px;
+}
+
+.windHumidDetails {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 30%;
+  font-size: 16px;
+  gap: 5px;
+}
+
+.loadingComponent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid blanchedalmond;
+  border-radius: 12px;
+  width: 330px;
+  height: 260px;
+  padding: 10px;
+  margin: 0 auto;
+}
+
+.loadingComponent img {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
+}
+
+@media screen and (max-width: 500px) {
+  .weatherComponent {
+    padding: 10px;
+    border-radius: 10px;
+    width: 95%;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .locationContainer {
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .iconContainer {
+    width: 100%;
+  }
+
+  .icon {
+    width: 80px;
+    height: 80px;
+  }
+
+  .locationDetails {
+    width: 100%;
+    font-size: 18px;
+    align-items: center;
+  }
+
+  .currentWeatherContainer {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5px;
+    height: 100px;
+  }
+  .loadingComponent {
+    width: 85%;
+    max-width: 300px;
+    height: 200px;
+    padding: 8px;
+  }
+
+  .loadingComponent img {
+    width: 400px;
+    height: 200px;
+  }
+
+  .temperatureDetails {
+    width: 100%;
+    justify-content: center;
+    font-size: 50px;
+    margin-bottom: 12px;
+  }
+
+  .windHumidDetails {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 15px;
+    gap: 12px;
+  }
+}
