@@ -29,7 +29,6 @@ export default function App() {
       setApiCallResponse(data);
     }
   };
-
   return (
     <div className="app-container">
       <div className="weather-card">
